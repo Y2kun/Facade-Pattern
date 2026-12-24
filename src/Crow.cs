@@ -7,7 +7,7 @@
         override
         public void move()
         {
-            Console.WriteLine("Crow Flighs");
+            Console.WriteLine("Crow flies");
         }
 
         override
