@@ -5,13 +5,13 @@
         public Pigeon() { }
 
         override
-        public void move()
+        public void Move()
         {
             Console.WriteLine("Pigeon walks");
         }
 
         override
-        public void makeNoise()
+        public void MakeNoise()
         {
             Console.WriteLine("Coo Coo");
         }

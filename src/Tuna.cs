@@ -5,13 +5,13 @@
         public Tuna() { }
 
         override
-        public void move()
+        public void Move()
         {
             Console.WriteLine("Tuna swims");
         }
 
         override
-        public void makeNoise()
+        public void MakeNoise()
         {
             Console.WriteLine("Blob Blob");
         }

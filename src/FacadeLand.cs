@@ -14,15 +14,15 @@ namespace Facade.src
 	    // Simplified method for land animals to make noise
 	    public void MakeLandAnimalsNoise()
 	    {
-	        cat.makeNoise();
-	        dog.makeNoise();
+	        cat.MakeNoise();
+	        dog.MakeNoise();
 	    }
 
 	    // Simplified method for land animals to move
 	    public void MoveLandAnimals()
 	    {
-	        cat.move();
-	        dog.move();
+	        cat.Move();
+	        dog.Move();
 	    }
 	}
 }
