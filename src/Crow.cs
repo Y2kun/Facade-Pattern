@@ -5,13 +5,13 @@
         public Crow() { }
 
         override
-        public void move()
+        public void Move()
         {
             Console.WriteLine("Crow flies");
         }
 
         override
-        public void makeNoise()
+        public void MakeNoise()
         {
             Console.WriteLine("Caw Caw");
         }

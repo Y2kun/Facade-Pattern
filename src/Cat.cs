@@ -5,13 +5,13 @@
         public Cat() { }
 
         override
-        public void move()
+        public void Move()
         {
             Console.WriteLine("Cat runs");
         }
 
         override
-        public void makeNoise()
+        public void MakeNoise()
         {
             Console.WriteLine("Meow");
         }

@@ -14,15 +14,15 @@ namespace Facade.src
 	    // Simplified method for air animals to make noise
 	    public void MakeAirAnimalsNoise()
 	    {
-	        crow.makeNoise();
-	        pigeon.makeNoise();
+	        crow.MakeNoise();
+	        pigeon.MakeNoise();
 	    }
 
 	    // Simplified method for air animals to move
 	    public void MoveAirAnimals()
 	    {
-	        crow.move();
-	        pigeon.move();
+	        crow.Move();
+	        pigeon.Move();
 	    }
 	}
 }

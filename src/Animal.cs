@@ -3,7 +3,7 @@
     internal abstract class Animal
     {
         public Animal() {}
-        public abstract void makeNoise();
-        public abstract void move();
+        public abstract void MakeNoise();
+        public abstract void Move();
     }
 }

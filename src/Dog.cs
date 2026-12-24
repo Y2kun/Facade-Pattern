@@ -5,13 +5,13 @@
         public Dog() { }
 
         override
-        public void move()
+        public void Move()
         {
             Console.WriteLine("Dog walks");
         }
 
         override
-        public void makeNoise()
+        public void MakeNoise()
         {
             Console.WriteLine("Woof Woof");
         }
